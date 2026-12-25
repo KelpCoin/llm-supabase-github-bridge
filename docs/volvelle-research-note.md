@@ -71,3 +71,10 @@ Cloudflare primary references:
 - https://developers.cloudflare.com/workflows/build/events-and-parameters/
 - https://developers.cloudflare.com/workers/platform/pricing/
 - https://developers.cloudflare.com/queues/platform/limits/
+
+
+### Route qualification inheritance and fallback retirement
+
+The Autopoiesis inference wheel delegates model catalogue/free-plan checks to the existing CUBE Volvelle `route_qualification.py` / `volvelle_route_filter.py`; it does not create a competing model catalogue. The existing Cloudflare Workers AI + OpenRouter routes are currently public/synthetic-only. They must not be promoted to private repository-code inference without separate private-code permission, terms approval, model-specific cost evidence, current capacity, and a fresh Volvelle receipt.
+
+The CUBE controller now requires every critical wheel plus two distinct qualified provider families before it emits a self-build candidate. The previous local Qwen single-model GitHub Actions builder is disabled. A missing route causes a recorded HOLD, not silent substitution.
