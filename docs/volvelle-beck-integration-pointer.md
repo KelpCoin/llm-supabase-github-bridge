@@ -34,3 +34,8 @@ A route is not usable merely because a provider advertises a free tier. Volvelle
 The durable Workflow uses Cloudflare's 10 ms Free CPU budget for short steps while waiting on network I/O or external runner events. Workflow steps can wait for unlimited wall-clock time and resume; the Workflow coordinates but does not run the coding model or test suite. Neon remains the canonical evidence ledger.
 
 Important state: PR #527 contains source and tests only. The existing deployed `beck-executor` Worker source/configuration is not in the CUBE repository tree, so its adapter routes and Service Bindings are still a required integration boundary. No Cloudflare deployment, provider qualification, or complete autonomous cycle is claimed yet.
+
+
+## External compute capacity audit (2026-12-25)
+
+Connected-account read-only checks found no DigitalOcean Droplets or MicroVMs and no registered Render Workflows. The existing Render `cube-economic-heartbeat` Cron Job is suspended by billing; it is not a code-build/test host and was not resumed. The CUBE private GitHub Actions jobs also fail before runner steps are allocated. Therefore no external NZ$0 private-code executor is currently verified. Keep Volvelle's execution wheel in WAITING; do not provision a paid resource or substitute an owner device.
